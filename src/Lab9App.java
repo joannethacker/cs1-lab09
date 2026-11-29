@@ -1,9 +1,7 @@
-package lab9;
-
 /**
- * <p>Title: The Lab9App class</p>
+ * Title: The Lab9App class<
  *
- * <p>Description: COMPLETE THIS</p>
+ * Description: COMPLETE THIS
  * 
  * @author your name(s) here
  */
