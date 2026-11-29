@@ -1,13 +1,11 @@
-package lab9;
-
 /**
- * <p>Title: The Card class</p>
+ * Title: Card class
  *
- * <p>Description: Description: This class will represent a single playing card 
+ * Description: Description: This class will represent a single playing card 
  * that has a value between 1 and 13 and a suit (clubs, diamonds, hearts or 
  * spades).  A card can return its value, suit, point value or reference to a 
  * String containing the card's value and suit.  It can check to see if two 
- * cards have the same value or the same suit or if a card is a face card. </p>
+ * cards have the same value or the same suit or if a card is a face card.
  * 
  * @author CSC 120 Instructor
  */
@@ -18,9 +16,10 @@ public class Card
     private String suit;
 
     /**
-     * parameterized Card constructor -- gets called when an object of 
-     * the Card class is instantiated sending a number as an argument -- it 
-     * determines the value and suit of the card based upon the number received
+     * Name: parameterized Card constructor 
+     * Description: gets called when an object of the Card class is instantiated 
+     * sending a number as an argument -- it determines the value and suit of the 
+     * card based upon the number received
      * @param num a number that gets converted to a value between 1 and 13
      * and a suit
      */
@@ -44,7 +43,8 @@ public class Card
     }
 
     /**
-     * getValue method -- returns what's stored in the instance variable value
+     * Name: getValue method
+     * Description: returns what's stored in the instance variable value
      * @return the state of the instance variable value
      */
     public int getValue()
@@ -53,7 +53,8 @@ public class Card
     }
 
     /**
-     * getSuit method -- returns what's stored in the instance variable suit
+     * Name: getSuit method
+     * Description: returns what's stored in the instance variable suit
      * @return a reference to a String that contains the state of the instance 
      * variable suit
      */
@@ -62,8 +63,9 @@ public class Card
         return suit;
     }
 
-    /** equalValue method -- determines if the otherCard's value is the same
-     * as this card's value
+    /** 
+     * Name: equalValue method
+     * Description: determines if the otherCard's value is the same as this card's value
      * @param otherCard a reference to the Card object (assumes the object has been 
      * instantiated) to compare to this Card object
      * @return true if the values are equal, false if the values are not equal
@@ -77,8 +79,8 @@ public class Card
     }
 
     /**
-     * equalSuit method -- determines if the otherCards's suit is the same as
-     * this card's suit
+     * Name: equalSuit method
+     * Description: determines if the otherCards's suit is the same as this card's suit
      * @param otherCard a reference to the Card object (assumes the object has been 
      * instantiated) to compare to this Card object
      * @return true if the suits are the same, false if they are not
@@ -92,8 +94,9 @@ public class Card
     }
 
     /**
-     * getPointValue method - this method returns the point value for the
-     * card - 10 for a face card, the actual value for cards 1 through 10
+     * Name: getPointValue method
+     * Description: this method returns the point value for the card - 10 for a face card, 
+     * the actual value for cards 1 through 10
      * @return the point value of the card
      */
     public int getPointValue()
@@ -105,8 +108,8 @@ public class Card
     }
     
     /**
-     * equalCard method -- determines if the otherCard has the same value and 
-     * suit as this card
+     * Name: equalCard method
+     * Description: determines if the otherCard has the same value and suit as this card
 	 * @param otherCard a reference to a Card object (assumes the object has been 
      * instantiated) to compare to this Card object
      * @return true if the value and suits are the same, false if they are not
@@ -120,7 +123,8 @@ public class Card
     }
     
     /**
-     * isAFaceCard method -- determines if this card is a face card
+     * Name: isAFaceCard method
+     * Description: determines if this card is a face card
      * @return true if this card is a face card, false if it is not
      */
     public boolean isAFaceCard()
@@ -132,7 +136,8 @@ public class Card
     }
 
     /**
-     * toString method -- this method returns the state of the card object
+     * Name: toString method
+     * Description: this method returns the state of the card object
      * @return a reference to a String object that contains the values stored
      * in the instance variables
      */
